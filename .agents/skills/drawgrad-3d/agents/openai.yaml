@@ -1,0 +1,4 @@
+interface:
+  display_name: "DrawGrad 3D"
+  short_description: "Generate and inspect textured GLB meshes on Intel Arc"
+  default_prompt: "Use $drawgrad-3d to generate a textured GLB from my image and check the mesh."
